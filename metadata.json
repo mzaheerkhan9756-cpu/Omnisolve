@@ -1,0 +1,6 @@
+{
+  "name": "OmniSolve",
+  "description": "Educational problem-solver with grade-level AI step-by-step solutions, scientific calculator, and real-time unit converters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

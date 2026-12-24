@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">OmniSolve</string>
+    <string name="hero_title">Welcome to OmniSolve</string>
+    <string name="hero_subtitle">Your academic problem-solver.</string>
+    <string name="recent_activity_title">Recent Activity</string>
+    <string name="nav_subjects">Subjects</string>
+    <string name="nav_calculator">Calculator</string>
+    <string name="nav_converters">Converters</string>
+    <string name="toggle_off">OFF</string>
+    <string name="toggle_on">ON</string>
+    <string name="toggle_cd_to_light">Switch to light mode</string>
+    <string name="toggle_cd_to_dark">Switch to dark mode</string>
+    <string name="solver_given_data">Given Data</string>
+    <string name="solver_formula_used">Formula Used</string>
+    <string name="solver_steps">Step-by-Step Calculation</string>
+    <string name="solver_final_answer">Final Answer</string>
+    <string name="solver_solve_btn">Solve with AI</string>
+    <string name="solver_photo_btn">Photo</string>
+    <string name="solver_camera_btn">Camera</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_clear_history">Clear history</string>
+    <string name="cd_delete_item">Delete solved problem</string>
+    <string name="cd_swap_units">Swap units</string>
+    <string name="cd_copy_result">Copy result</string>
+</resources>
